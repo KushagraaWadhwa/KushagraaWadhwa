@@ -4,7 +4,7 @@ I’m an AI/ML engineer and an M.Tech student in Artificial Intelligence & Data 
 
 ## Selected work
 
-- [SalesAssist-AI](https://github.com/KushagraaWadhwa/SalesAssist-AI) — a voice-assistance prototype that transcribes system audio with Whisper, detects questions, and retrieves answers from local documents using LlamaIndex.
+- [SalesAssist-AI](https://github.com/KushagraaWadhwa/salesassist-ai) — a voice-assistance prototype that transcribes system audio with Whisper, detects questions, and retrieves answers from local documents using LlamaIndex.
 - **Patient monitoring** — built a React and FastAPI platform for live vital-sign monitoring and threshold alerts. Published a separate [Qwen2.5-VL prescription OCR adapter](https://huggingface.co/KushagraWadhwa/medical-prescription-ocr-india) for extracting structured fields from English and Hindi prescriptions.
 
 ## Open source
